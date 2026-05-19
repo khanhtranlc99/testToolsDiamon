@@ -1,0 +1,5 @@
+/Users/macbook/ProjectUnity/OsMetaNew/.utmp/RelWithDebInfo/6f5k5i3n/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/macbook/ProjectUnity/OsMetaNew/.utmp/RelWithDebInfo/6f5k5i3n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/macbook/ProjectUnity/OsMetaNew/.utmp/RelWithDebInfo/6f5k5i3n/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/macbook/ProjectUnity/OsMetaNew/.utmp/RelWithDebInfo/6f5k5i3n/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/macbook/ProjectUnity/OsMetaNew/.utmp/RelWithDebInfo/6f5k5i3n/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

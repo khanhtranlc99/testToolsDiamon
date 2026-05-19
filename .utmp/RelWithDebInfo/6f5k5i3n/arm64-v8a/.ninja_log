@@ -1,0 +1,5 @@
+# ninja log v5
+160	308	1778835855699200941	/Users/macbook/ProjectUnity/OsMetaNew/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6f5k5i3n/obj/arm64-v8a/libswappywrapper.so	f2cc35d285a10454
+3	159	1778835855580919416	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	74a6b5d3f112a6a7
+3	196	1779136444076793741	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	74a6b5d3f112a6a7
+196	346	1779136444193233320	/Users/macbook/ProjectUnity/OsMetaNew/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6f5k5i3n/obj/arm64-v8a/libswappywrapper.so	f2cc35d285a10454
